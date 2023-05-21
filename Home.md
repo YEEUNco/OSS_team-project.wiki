@@ -34,26 +34,35 @@
 
 >맛집 등록, 불러오기, 수정, 삭제 기능
 >종류와 구 단위로 맛집 검색 및 소개
->맛집 구분에서 중요한 인증된 별점
->파일 볼러오기, 저장 기능
+>맛집 후기 작성 및 후기 보기
+>파일 불러오기, 저장 기능
 
 ***
 
 __1.맛집 등록, 불러오기, 수정, 삭제 기능__
 
-[[결과.jpg]]
+<img width="367" alt="메뉴1" src="https://github.com/YEEUNco/OSS_team-project/assets/128612418/cb40e4bf-9f44-437d-acc2-f004a3123589">
+<img width="679" alt="메뉴1결과" src="https://github.com/YEEUNco/OSS_team-project/assets/128612418/332373bc-7d9d-4e7f-814c-513b401f5731">
+<img width="343" alt="메뉴3" src="https://github.com/YEEUNco/OSS_team-project/assets/128612418/fcc9717c-7168-43b0-970d-c07d1b015ff8">
+<img width="617" alt="메뉴3결과" src="https://github.com/YEEUNco/OSS_team-project/assets/128612418/5e8c28ab-0421-4b85-a5bc-2296838e0b69">
+<img width="291" alt="메뉴4" src="https://github.com/YEEUNco/OSS_team-project/assets/128612418/e3d21acd-9aea-424e-8fd9-09d013042734">
+<img width="595" alt="메뉴4결과" src="https://github.com/YEEUNco/OSS_team-project/assets/128612418/baed1bbb-3b7b-415d-a4c0-0496177c7ff9">
 
 __2.종류와 구 단위로 맛집 검색 및 소개__
 
-[[결과.jpg]]
+<img width="600" alt="메뉴9" src="https://github.com/YEEUNco/OSS_team-project/assets/128612418/29b0a648-8c4f-4650-b0ad-43dfbad91d50">
+<img width="697" alt="메뉴10" src="https://github.com/YEEUNco/OSS_team-project/assets/128612418/f2778977-9427-488a-ab6b-c40f4a5a0a70">
+<img width="595" alt="메뉴11" src="https://github.com/YEEUNco/OSS_team-project/assets/128612418/bc78fc37-1876-4c1f-93b6-8a35e0f71580">
 
-__3.별점 출력__
+__3.후기 작성 및 후기 보기__
 
-[[결과.jpg]]
+<img width="401" alt="메뉴7,8" src="https://github.com/YEEUNco/OSS_team-project/assets/128612418/7debb197-9158-4df1-ba38-a21a8a261b0d">
 
 __4.파일 불러오기, 저장 기능__
 
-[[결과.jpg]]
+<img width="628" alt="메뉴5" src="https://github.com/YEEUNco/OSS_team-project/assets/128612418/1dfaf539-8cca-4e76-930b-4374cbe53f12">
+<img width="317" alt="메뉴6" src="https://github.com/YEEUNco/OSS_team-project/assets/128612418/9df19d85-e8b2-4778-be60-eecaac3b1f6d">
+<img width="457" alt="메뉴6결과" src="https://github.com/YEEUNco/OSS_team-project/assets/128612418/a65e3fc8-291e-403c-aa7d-d2a1b2605e23">
 
 <a name="roles" />
 
