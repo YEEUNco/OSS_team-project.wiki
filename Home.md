@@ -16,7 +16,6 @@
 
 서울에 있는 맛집을 널리 알리고, 후기를 남기고, 검색해보세요. 한식, 양식, 중식, 일식 다양한 맛집을 찾아보고 추천받을 수 있습니다.
 
-The following links provide more context around Hystrix and the challenges that it attempts to address:
 
 <a name="purpose" />
 
