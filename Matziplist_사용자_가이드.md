@@ -1,4 +1,4 @@
-# MD_사용자_가이드
+# Matziplist_사용자_가이드
 --------------------------
 
 ### 🔎이름, 지역, 종류별 검색 함수 [search(pList p, string str, pNode (*find)(pList, pNode, string))]🔎
