@@ -27,9 +27,9 @@
 #
 ### 🥨맛집 리스트를 확인하는 함수 [show(pList p)]🥨
 
-<img width="628" alt="메뉴5" src="https://github.com/YEEUNco/OSS_team-project/assets/128612418/1dfaf539-8cca-4e76-930b-4374cbe53f12">
- 
- * 엄.. 따로 있어야할거 같은뎀..
+<img width="614" alt="menu2" src="https://github.com/YEEUNco/OSS_team-project/assets/121320706/13601895-12d3-4d77-a0b1-21e0fae956d6">
+
+ * 맛집 리스트를 모두 확인할 수 있습니다.ᐟ 
 
 #
 ### 🥨맛집을 업데이트하는 함수 [update(pList p, string namex, string gux, string typex, string timex, string breakTimex , string offx, string ratingx, string bookx)]🥨
