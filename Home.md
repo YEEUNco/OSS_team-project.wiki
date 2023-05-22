@@ -14,6 +14,7 @@
 
  * [프로젝트 참여자](https://github.com/YEEUNco/OSS_team-project/wiki/프로젝트_참여자)
  * [개발일지](https://github.com/YEEUNco/OSS_team-project/wiki/개발일지)
+ * [개발 시행착오](https://github.com/YEEUNco/OSS_team-project/wiki/개발-시행착오)
 
 ## 3. 회고
  
